@@ -1,4 +1,4 @@
 """Налаштування системи «Бібліотека коледжу»."""
 
 MAX_COPIES_READER = 5
-LOAN_DAYS = 30
+MAX_COPIES_TEACHER = 15
